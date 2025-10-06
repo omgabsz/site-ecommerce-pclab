@@ -1,0 +1,208 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: #000;
+  color: #fff;
+}
+
+.container {
+  max-width: 1000px;
+  margin: 40px auto;
+  background: linear-gradient(145deg, #0a0a0a, #1a1a1a);
+  border-radius: 20px;
+  box-shadow: 0 0 25px rgba(30, 144, 255, 0.15);
+  overflow: hidden;
+}
+
+/* HEADER */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #111;
+  padding: 15px 25px;
+  border-bottom: 3px solid #1e90ff;
+}
+
+nav a {
+  text-decoration: none;
+  color: #fff;
+  margin: 0 12px;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #1e90ff;
+}
+
+.login-icon {
+  font-size: 1.5em;
+  color: #1e90ff;
+}
+
+/* BANNER */
+.banner {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.banner h1 {
+  font-size: 2em;
+  color: #1e90ff;
+}
+
+.banner span {
+  color: #fff;
+}
+
+.banner p {
+  margin: 15px 0 25px;
+  color: #ccc;
+}
+
+.btn {
+  text-decoration: none;
+  background: #1e90ff;
+  color: #000;
+  padding: 10px 25px;
+  border-radius: 10px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #fff;
+  color: #1e90ff;
+}
+
+/* LOGO NO BANNER */
+.logo-banner {
+  margin: 25px 0;
+  text-align: center;
+}
+
+.logo-banner img {
+  width: 200px;
+  height: auto;
+  filter: drop-shadow(0 0 6px #1e90ff);
+  transition: transform 0.3s ease, filter 0.3s ease;
+}
+
+.logo-banner img:hover {
+  transform: scale(1.05);
+  filter: drop-shadow(0 0 12px #1e90ff);
+}
+
+/* FORMULÁRIO */
+.form-section {
+  padding: 40px;
+  text-align: center;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+label {
+  text-align: left;
+  color: #1e90ff;
+}
+
+input, select, textarea {
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  background: #111;
+  color: #fff;
+  outline: none;
+}
+
+input::placeholder, textarea::placeholder {
+  color: #ccc;
+}
+
+button {
+  background: #1e90ff;
+  border: none;
+  padding: 10px 25px;
+  border-radius: 10px;
+  font-weight: bold;
+  cursor: pointer;
+  color: #000;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #fff;
+  color: #1e90ff;
+}
+
+/* PRODUTOS */
+.cards-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 25px;
+  padding: 30px;
+}
+
+.card {
+  background: #111;
+  border: 1px solid #222;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(30, 144, 255, 0.15);
+  padding: 15px;
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: scale(1.03);
+  border-color: #1e90ff;
+}
+
+.card img {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+.card h3 {
+  color: #1e90ff;
+  margin-bottom: 5px;
+}
+
+.card p {
+  color: #ccc;
+  margin-bottom: 10px;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 15px;
+  background: #111;
+  color: #ccc;
+  border-top: 3px solid #1e90ff;
+}
+
+/* RESPONSIVO */
+@media (max-width: 600px) {
+  header {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  nav a {
+    display: block;
+    margin: 8px 0;
+  }
+}
